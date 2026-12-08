@@ -29,7 +29,7 @@
   <picture><source media="(max-width: 1011px)" srcset="assets/operator-m.svg" /><img src="assets/operator.svg" alt="Operator file: Jay Lalkiya, cyber security intern in Ahmedabad. BCA Honours (CGPA 8.48), NSQF Level 4 cyber security trainee at Adani Saksham, red team intern at CyArt Tech, CodeAlpha certified, open to SOC analyst roles" width="100%" /></picture>
 </p>
 
-I started as a developer (React, Node.js, Java), so I know how applications are built. That helps me work out *why* a vulnerability exists, not just spot that it does. Now I build the attack to learn where the detection has to go.
+I'm a cyber security fresher from Ahmedabad. I studied BCA and worked as a web developer intern (React, Node.js, Java), so I know how web apps are built. Now I'm learning security: 300+ hours of NSQF Level 4 training, a finished internship at CodeAlpha, and an ongoing internship at CyArt Tech. I'm looking for SOC analyst and entry-level security roles.
 
 <h2 id="capabilities">&#9618; capabilities</h2>
 
@@ -39,7 +39,7 @@ I started as a developer (React, Node.js, Java), so I know how applications are 
 
 <h2 id="internship-codealpha">&#9618; internship: CodeAlpha</h2>
 
-Four security builds from my CodeAlpha internship (Oct to Nov 2026), each public with source and docs.
+Four projects from my CodeAlpha internship (Oct to Nov 2026), all public on GitHub.
 [![Certificate post](https://img.shields.io/badge/Completed-Certificate%20%2B%20LOR-4ade80?style=flat-square&logo=linkedin&logoColor=4ade80&labelColor=060b12)](https://lnkd.in/p/dvjfbfzX)
 
 <p align="center">
@@ -68,7 +68,7 @@ PhishGuard is live: **[try the training site](https://jaylalkiya.github.io/CodeA
   <img src="assets/mode-dark.svg" alt="Mode banner: defender in dark mode, attacker in light mode" width="100%" />
 </picture>
 
-Green modules catch attacks. Red modules are attacks I built to learn where detection has to go, and they only run against targets I'm authorized to test.
+Green projects detect attacks. Red projects are attack tools I built to learn how detection works. I only run them on my own systems or on systems I have permission to test.
 
 <p align="center">
   <a href="https://github.com/jaylalkiya/gullaktrap"><picture><source media="(max-width: 1011px)" srcset="assets/card-gullaktrap-m.svg" /><img src="assets/card-gullaktrap.svg" alt="GullakTrap: multi-protocol honeypot with 7 decoy services" width="49%" /></picture></a>
@@ -89,11 +89,9 @@ Green modules catch attacks. Red modules are attacks I built to learn where dete
 
 <h2 id="certifications">&#9618; certifications</h2>
 
-<p align="center">
-  <a href="https://www.credly.com/badges/82b4642d-b3ac-48e2-b5b3-78b9affdf9a5"><img src="https://img.shields.io/badge/APIsec-API%20Penetration%20Testing%20(12h)-4ade80?style=for-the-badge&labelColor=060b12" alt="API Penetration Testing, APIsec University, Dec 2026" /></a>
-  <a href="https://www.credly.com/badges/92d2e3b1-bb82-449a-8eec-8510f3a01be4"><img src="https://img.shields.io/badge/APIsec-API%20Security%20Fundamentals%20(2h)-4ade80?style=for-the-badge&labelColor=060b12" alt="API Security Fundamentals, APIsec University, Dec 2026" /></a>
-  <a href="https://lnkd.in/p/dvjfbfzX"><img src="https://img.shields.io/badge/CodeAlpha-Cyber%20Security%20Internship-4ade80?style=for-the-badge&labelColor=060b12" alt="CodeAlpha Cyber Security Internship certificate" /></a>
-</p>
+- [API Penetration Testing (12 hours)](https://www.credly.com/badges/82b4642d-b3ac-48e2-b5b3-78b9affdf9a5) &ndash; APIsec University, Dec 2026
+- [API Security Fundamentals (2 hours)](https://www.credly.com/badges/92d2e3b1-bb82-449a-8eec-8510f3a01be4) &ndash; APIsec University, Dec 2026
+- [Cyber Security Internship certificate + letter of recommendation](https://lnkd.in/p/dvjfbfzX) &ndash; CodeAlpha, Nov 2026
 
 <h2 id="experience">&#9618; experience</h2>
 
