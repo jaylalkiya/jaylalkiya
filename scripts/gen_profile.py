@@ -38,15 +38,15 @@ def write(name, content):
 # ---------------------------------------------------------------- operator file
 def operator():
     w, h = 1100, 380
-    b = header(w, "OPERATOR FILE // whoami", "STATUS: OPEN TO WORK")
-    rows = [("NAME", "Jay Lalkiya", WHITE), ("ROLE", "Cyber security intern · SOC / blue team", TEXT),
+    b = header(w, "PROFILE // whoami", "STATUS: OPEN TO WORK")
+    rows = [("NAME", "Jay Lalkiya", WHITE), ("ROLE", "Cyber security fresher · SOC / network security", TEXT),
             ("BASE", "Ahmedabad, Gujarat, India", TEXT),
             ("EDUCATION", "BCA (Honours) · CGPA 8.48 · 84.09%", TEXT),
             ("TRAINING", "NSQF Level 4 Cyber Security · 300+ hrs · Adani Saksham", TEXT),
-            ("CURRENT", "Red team intern @ CyArt Tech", TEXT),
+            ("CURRENT", "Intern (red teaming domain) @ CyArt Tech", TEXT),
             ("COMPLETED", "Cyber security intern @ CodeAlpha · certified + LOR", GREEN),
-            ("FOCUS", "SOC monitoring · detection · web app security · IR", TEXT),
-            ("ASK ME", "firewalls & access control, alert triage, OWASP", TEXT),
+            ("FOCUS", "SOC monitoring · network security · web app security", TEXT),
+            ("TOOLS", "Kali Linux, Wireshark, Nmap, Suricata, Python", TEXT),
             ("SEEKING", "SOC analyst / cybersecurity roles · available now", AMBER)]
     y = 82
     for k, v, c in rows:
@@ -64,21 +64,18 @@ def operator():
     for i, (dx, dy, c) in enumerate([(40, -50, RED), (-60, 30, AMBER), (20, 70, RED), (-30, -80, AMBER), (75, 25, RED)]):
         b += (f'<circle cx="{cx+dx}" cy="{cy+dy}" r="4" fill="{c}" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4s" begin="{i*0.8}s" repeatCount="indefinite"/></circle>')
     b += f'<circle cx="{cx}" cy="{cy}" r="5" fill="{GREEN}"/>'
-    b += T(cx, cy + r + 26, "THREAT SCAN: ACTIVE", 11, MUTED, 400, 'text-anchor="middle" letter-spacing="2"')
-    # stamp
-    b += (f'<g transform="rotate(-11 700 330)"><rect x="610" y="306" width="190" height="44" fill="none" stroke="{RED}" stroke-width="3" rx="3"/>'
-          + T(705, 337, "VERIFIED", 26, RED, 800, 'text-anchor="middle" letter-spacing="5"') + '</g>')
-    write("operator.svg", svg(w, h, "Operator file: Jay Lalkiya, cyber security intern in Ahmedabad. BCA Honours, NSQF L4 cyber security trainee, red team intern at CyArt Tech, CodeAlpha certified, open to SOC analyst roles", b))
+    b += T(cx, cy + r + 26, "OPEN TO WORK", 11, MUTED, 400, 'text-anchor="middle" letter-spacing="2"')
+    write("operator.svg", svg(w, h, "About me: Jay Lalkiya, cyber security fresher in Ahmedabad. BCA Honours, NSQF L4 cyber security trainee, intern at CyArt Tech, CodeAlpha internship completed, open to SOC analyst roles", b))
 
 # ---------------------------------------------------------------- capability matrix
 def skills():
     w = 1100
-    cols = [("DETECT", GREEN, ["SOC monitoring", "Suricata IDS", "Detection engineering", "MITRE ATT&CK mapping", "Alert triage"]),
-            ("DEFEND", BLUE, ["Firewalls & access control", "Networking fundamentals", "Audit & compliance", "Linux", "Incident response basics"]),
+    cols = [("DETECT", GREEN, ["SOC monitoring", "Suricata IDS", "Wireshark", "MITRE ATT&CK mapping", "Packet analysis"]),
+            ("DEFEND", BLUE, ["Firewalls & access control", "Networking fundamentals", "Audit & compliance", "Linux", "Kali Linux"]),
             ("ATTACK", RED, ["VAPT fundamentals", "Secure code review", "Web recon (nmap, nuclei)", "OWASP Top 10", "Honeypot design"]),
             ("BUILD", AMBER, ["Python security tooling", "Java · JavaScript", "React · Node.js", "MySQL · PostgreSQL", "Git"])]
     h = 44 + 30 + 46 + 5 * 34 + 24
-    b = header(w, "CAPABILITY MATRIX", "ALL SYSTEMS ONLINE")
+    b = header(w, "CAPABILITY MATRIX", "SKILLS")
     cw = (w - 48 - 3 * 14) / 4
     for i, (name, c, items) in enumerate(cols):
         x = 24 + i * (cw + 14)
@@ -89,7 +86,7 @@ def skills():
             yy = 134 + j * 34
             b += led(x + 22, yy - 4, c, f"{1.2 + (i + j) % 4 * 0.35:.2f}s", 3.5)
             b += T(x + 36, yy, esc(it), 13, TEXT)
-    write("skills.svg", svg(w, h, "Capability matrix. Detect: SOC monitoring, Suricata, detection engineering, ATT&CK mapping, alert triage. Defend: firewalls, networking, audit, Linux, incident response. Attack: VAPT, secure code review, web recon, OWASP Top 10, honeypot design. Build: Python, Java, JavaScript, React, Node.js, SQL, Git", b))
+    write("skills.svg", svg(w, h, "Capability matrix. Detect: SOC monitoring, Suricata, Wireshark, ATT&CK mapping, packet analysis. Defend: firewalls, networking, audit, Linux, Kali Linux. Attack: VAPT, secure code review, web recon, OWASP Top 10, honeypot design. Build: Python, Java, JavaScript, React, Node.js, SQL, Git", b))
 
 # ---------------------------------------------------------------- project cards
 def card(fname, num, kind, title, desc, chips, color, status="ONLINE"):
@@ -164,8 +161,8 @@ def attack():
 # ---------------------------------------------------------------- experience timeline
 def timeline():
     w = 1100
-    items = [("OCT 2026 - NOW", "Intern, Red Teaming", "CyArt Tech", "Four-month internship in the red teaming domain.", "ACTIVE", AMBER),
-             ("OCT - NOV 2026", "Cyber Security Intern", "CodeAlpha", "Shipped a network IDS, a secure code review, a packet sniffer and a phishing course. Certificate + LOR.", "COMPLETE", GREEN),
+    items = [("OCT 2026 - NOW", "Intern, Red Teaming", "CyArt Tech", "4-month internship. Team lead for the AuthScan scanner feature.", "ACTIVE", AMBER),
+             ("OCT - NOV 2026", "Cyber Security Intern", "CodeAlpha", "Built a network IDS, a secure code review, a packet sniffer and a phishing course. Certificate + LOR.", "COMPLETE", GREEN),
              ("2026 - NOW", "Cyber Security Program, NSQF L4", "Adani Saksham, Ahmedabad", "300+ hrs: networks, firewalls, audit, SOC monitoring and escalation, VAPT in lab environments.", "ACTIVE", AMBER),
              ("DEC 2025 - JAN 2026", "React.js & Node.js Developer Intern", "TechRover Solutions", "120 hrs building a full app: auth, REST APIs, PostgreSQL schema design.", "COMPLETE", GREEN)]
     rowh = 92

@@ -54,11 +54,11 @@ def monitor():
         b += (f'<text x="24" y="78" {NAME} fill="{col}" opacity=".8">JAY LALKIYA<animateTransform attributeName="transform" type="translate" '
               f'values="{vals}" keyTimes="0;.04;.08;.12;.7;.73;1" calcMode="discrete" dur="3s" repeatCount="indefinite"/></text>')
     b += f'<text x="24" y="78" {NAME} fill="{WHITE}">JAY LALKIYA</text>'
-    b += T(26, 116, "CYBER SECURITY INTERN", 21, GREEN, 700, 'letter-spacing="1.5"')
-    b += T(26, 144, "SOC · BLUE TEAM · RED TEAM", 18, GREEN, 400, 'letter-spacing="1"')
+    b += T(26, 116, "CYBER SECURITY FRESHER", 21, GREEN, 700, 'letter-spacing="1.5"')
+    b += T(26, 144, "SOC · NETWORK SECURITY", 18, GREEN, 400, 'letter-spacing="1"')
     b += led(34, 182, "#ff4d4d", 8, "1s") + T(52, 189, "LIVE", 20, RED, 800, 'letter-spacing="3"')
     b += (f'<rect x="130" y="166" width="230" height="32" rx="5" fill="#2a0d10" stroke="#ff4d4d"><animate attributeName="stroke-opacity" values="1;.2;1" dur=".8s" repeatCount="indefinite"/></rect>'
-          + T(245, 188, "THREAT LEVEL: HIGH", 16, RED, 800, 'text-anchor="middle" letter-spacing="1"'))
+          + T(245, 188, "HONEYPOT DEMO", 16, RED, 800, 'text-anchor="middle" letter-spacing="1"'))
     b += T(576, 189, "AHMEDABAD", 15, MUTED, 400, 'text-anchor="end" letter-spacing="1"')
     b += T(24, 240, "INCOMING ATTACKS · DEMO FEED", 14, MUTED, 400, 'letter-spacing="2"')
     lat = LAT0
@@ -113,36 +113,34 @@ def monitor():
         else:
             b += T(x + 18, f"{yy+72:.1f}", v, 32, c, 800)
     y += 200 + 20
-    b += T(24, f"{y:.1f}", "&#9656; CodeAlpha certified", 17, TEXT) + T(24, f"{y+28:.1f}", "&#9656; Red team intern @ CyArt Tech", 17, TEXT)
+    b += T(24, f"{y:.1f}", "&#9656; CodeAlpha certified", 17, TEXT) + T(24, f"{y+28:.1f}", "&#9656; Intern @ CyArt Tech", 17, TEXT)
     b += T(24, f"{y+62:.1f}", "OPEN TO SOC ANALYST ROLES", 21, WHITE, 800)
     b += (f'<rect x="354" y="{y+44:.1f}" width="12" height="22" fill="{GREEN}"><animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>')
     b += (f'<rect x="0" y="-160" width="{W}" height="160" fill="{GREEN}" fill-opacity=".05"><animate attributeName="y" values="-160;{y+90:.0f}" dur="6s" repeatCount="indefinite"/></rect>')
-    svg("live-monitor-m.svg", W, int(y + 90), "Live security monitor: Jay Lalkiya, cyber security intern. Demo attacks are caught by the GullakTrap honeypot in Ahmedabad", b)
+    svg("live-monitor-m.svg", W, int(y + 90), "Live security monitor: Jay Lalkiya, cyber security fresher. Demo attacks are caught by the GullakTrap honeypot in Ahmedabad", b)
 
 
 # ------------------------------------------------------------------ operator file
 def operator():
-    rows = [("NAME", "Jay Lalkiya", WHITE), ("ROLE", "Cyber security intern", TEXT), ("BASE", "Ahmedabad, Gujarat", TEXT),
+    rows = [("NAME", "Jay Lalkiya", WHITE), ("ROLE", "Cyber security fresher", TEXT), ("BASE", "Ahmedabad, Gujarat", TEXT),
             ("EDUCATION", "BCA (Hons) · CGPA 8.48", TEXT), ("TRAINING", "NSQF L4 · 300+ hrs · Adani", TEXT),
-            ("CURRENT", "Red team intern @ CyArt", TEXT), ("COMPLETED", "CodeAlpha · cert + LOR", GREEN),
-            ("FOCUS", "SOC · detection · web sec", TEXT), ("SEEKING", "SOC analyst roles · now", AMBER)]
-    b = head("OPERATOR FILE", "STATUS: OPEN TO WORK")
+            ("CURRENT", "Intern @ CyArt Tech", TEXT), ("COMPLETED", "CodeAlpha · cert + LOR", GREEN),
+            ("FOCUS", "SOC · network · web sec", TEXT), ("SEEKING", "SOC analyst roles · now", AMBER)]
+    b = head("PROFILE", "STATUS: OPEN TO WORK")
     y = 120
     for k, v, c in rows:
         b += T(24, y, k, 15, MUTED, 400, 'letter-spacing="2"') + T(24, y + 30, esc(v), 23, c, 800 if c != TEXT else 400)
         y += 66
-    b += (f'<g transform="rotate(-11 470 140)"><rect x="390" y="112" width="170" height="46" fill="none" stroke="{RED}" stroke-width="3" rx="3"/>'
-          + T(475, 145, "VERIFIED", 26, RED, 800, 'text-anchor="middle" letter-spacing="4"') + '</g>')
-    svg("operator-m.svg", W, y - 10, "Operator file: Jay Lalkiya, cyber security intern, open to SOC analyst roles", b)
+    svg("operator-m.svg", W, y - 10, "About me: Jay Lalkiya, cyber security fresher, open to SOC analyst roles", b)
 
 
 # ------------------------------------------------------------------ skills
 def skills():
-    groups = [("DETECT", GREEN, ["SOC monitoring", "Suricata IDS", "Detection eng.", "ATT&CK mapping", "Alert triage"]),
-              ("DEFEND", BLUE, ["Firewalls & ACLs", "Networking", "Audit & compliance", "Linux", "Incident response"]),
+    groups = [("DETECT", GREEN, ["SOC monitoring", "Suricata IDS", "Wireshark", "ATT&CK mapping", "Packet analysis"]),
+              ("DEFEND", BLUE, ["Firewalls & ACLs", "Networking", "Audit & compliance", "Linux", "Kali Linux"]),
               ("ATTACK", RED, ["VAPT basics", "Secure code review", "Web recon", "OWASP Top 10", "Honeypot design"]),
               ("BUILD", AMBER, ["Python tooling", "Java · JS", "React · Node.js", "MySQL · Postgres", "Git"])]
-    b = head("CAPABILITY MATRIX", "ALL SYSTEMS ONLINE")
+    b = head("CAPABILITY MATRIX", "SKILLS")
     y = 96
     for name, c, items in groups:
         rows = (len(items) + 1) // 2

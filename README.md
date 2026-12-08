@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(max-width: 1011px)" srcset="assets/live-monitor-m.svg" /><img src="live-monitor-v2.svg" alt="Live security monitor: Jay Lalkiya, cyber security intern. Demo attacks from around the world fly toward Ahmedabad and are caught by the GullakTrap honeypot" width="100%" /></picture>
+  <picture><source media="(max-width: 1011px)" srcset="assets/live-monitor-m.svg" /><img src="live-monitor-v2.svg" alt="Live security monitor: Jay Lalkiya, cyber security fresher. Demo attacks from around the world fly toward Ahmedabad and are caught by the GullakTrap honeypot" width="100%" /></picture>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 <h2 id="whoami">&#9618; whoami</h2>
 
 <p align="center">
-  <picture><source media="(max-width: 1011px)" srcset="assets/operator-m.svg" /><img src="assets/operator.svg" alt="Operator file: Jay Lalkiya, cyber security intern in Ahmedabad. BCA Honours (CGPA 8.48), NSQF Level 4 cyber security trainee at Adani Saksham, red team intern at CyArt Tech, CodeAlpha certified, open to SOC analyst roles" width="100%" /></picture>
+  <picture><source media="(max-width: 1011px)" srcset="assets/operator-m.svg" /><img src="assets/operator.svg" alt="About me: Jay Lalkiya, cyber security fresher in Ahmedabad. BCA Honours (CGPA 8.48), NSQF Level 4 cyber security trainee at Adani Saksham, intern at CyArt Tech, CodeAlpha internship completed, open to SOC analyst roles" width="100%" /></picture>
 </p>
 
 I'm a cyber security fresher from Ahmedabad. I studied BCA and worked as a web developer intern (React, Node.js, Java), so I know how web apps are built. Now I'm learning security: 300+ hours of NSQF Level 4 training, a finished internship at CodeAlpha, and an ongoing internship at CyArt Tech. I'm looking for SOC analyst and entry-level security roles.
@@ -34,7 +34,7 @@ I'm a cyber security fresher from Ahmedabad. I studied BCA and worked as a web d
 <h2 id="capabilities">&#9618; capabilities</h2>
 
 <p align="center">
-  <picture><source media="(max-width: 1011px)" srcset="assets/skills-m.svg" /><img src="assets/skills.svg" alt="Capability matrix: detect, defend, attack and build skills" width="100%" /></picture>
+  <picture><source media="(max-width: 1011px)" srcset="assets/skills-m.svg" /><img src="assets/skills.svg" alt="Skills: detect, defend, attack and build" width="100%" /></picture>
 </p>
 
 <h2 id="internship-codealpha">&#9618; internship: CodeAlpha</h2>
@@ -112,7 +112,7 @@ Green projects detect attacks. Red projects are attack tools I built to learn ho
 </p>
 
 <p align="center">
-  <img src="soc-board.svg" alt="SOC status board: zero days since last false positive, infinity alerts triaged today, coffee to code ratio unhealthy" width="420" />
+  <img src="soc-board.svg" alt="Quick stats: 10 security tools built, 300+ hours of cyber security training, 3 certificates" width="420" />
 </p>
 
 <p align="center"><i>"Understand how it's built to understand how it breaks."</i></p>

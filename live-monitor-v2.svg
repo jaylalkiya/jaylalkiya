@@ -50,11 +50,11 @@
 <text x="34" y="60" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="46" font-weight="800" letter-spacing="4" fill="#ff2e63" opacity=".8">JAY LALKIYA<animateTransform attributeName="transform" type="translate" values="0 0;-4 1;3 -1;0 0;0 0;-2 0;0 0" keyTimes="0;.04;.08;.12;.7;.73;1" calcMode="discrete" dur="3s" repeatCount="indefinite"/></text>
 <text x="34" y="60" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="46" font-weight="800" letter-spacing="4" fill="#08d9d6" opacity=".8">JAY LALKIYA<animateTransform attributeName="transform" type="translate" values="0 0;4 -1;-3 1;0 0;0 0;2 1;0 0" keyTimes="0;.04;.08;.12;.7;.73;1" calcMode="discrete" dur="3s" repeatCount="indefinite"/></text>
 <text x="34" y="60" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="46" font-weight="800" letter-spacing="4" fill="#ffffff">JAY LALKIYA</text>
-<text x="36" y="92" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="15" fill="#4ade80" letter-spacing="1.5">CYBER SECURITY INTERN <tspan fill="#5b738f">//</tspan> SOC · BLUE TEAM · RED TEAM <tspan fill="#5b738f">//</tspan> AHMEDABAD, INDIA</text>
+<text x="36" y="92" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="15" fill="#4ade80" letter-spacing="1.5">CYBER SECURITY FRESHER <tspan fill="#5b738f">//</tspan> SOC · NETWORK SECURITY <tspan fill="#5b738f">//</tspan> AHMEDABAD, INDIA</text>
 <circle cx="905" cy="40" r="7" fill="#ff4d4d"><animate attributeName="opacity" values="1;.15;1" dur="1s" repeatCount="indefinite"/></circle>
 <text x="921" y="46" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="17" font-weight="700" fill="#ff6b6b" letter-spacing="3">LIVE</text>
 <rect x="896" y="62" width="180" height="26" rx="4" fill="#2a0d10" stroke="#ff4d4d"><animate attributeName="stroke-opacity" values="1;.2;1" dur=".8s" repeatCount="indefinite"/></rect>
-<text x="986" y="80" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="12" font-weight="700" fill="#ff6b6b" letter-spacing="1.5">THREAT LEVEL: HIGH</text>
+<text x="986" y="80" text-anchor="middle" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="12" font-weight="700" fill="#ff6b6b" letter-spacing="1.5">HONEYPOT DEMO</text>
 <text x="896" y="104" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="10" fill="#5b738f" letter-spacing="1">SENSOR: GULLAKTRAP-01</text>
 <rect x="24" y="130" width="630" height="281" rx="8" fill="#08111b" stroke="#1d2a3a"/>
 <rect x="664" y="130" width="412" height="281" rx="8" fill="#08111b" stroke="#1d2a3a"/>
@@ -2174,8 +2174,8 @@
 <text x="838.0" y="482.5" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="26" font-weight="700" fill="#4ade80">0</text>
 <rect x="208.0" y="470.5" width="54" height="6" rx="3" fill="#1d2a3a"/>
 <rect x="208.0" y="470.5" width="20" height="6" rx="3" fill="#ff6b6b"><animate attributeName="width" values="14;54;30;46;14" dur="4s" repeatCount="indefinite"/></rect>
-<text x="34" y="530.5142857142857" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="14" fill="#8fa3ba"><tspan fill="#4ade80">&#9656;</tspan> CodeAlpha certified   <tspan fill="#4ade80">&#9656;</tspan> Red team intern @ CyArt Tech   <tspan fill="#4ade80">&#9656;</tspan> <tspan fill="#ffffff" font-weight="700">OPEN TO SOC ANALYST ROLES</tspan></text>
-<rect x="702" y="517.5142857142857" width="9" height="17" fill="#4ade80"><animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<text x="34" y="530.5142857142857" font-family="ui-monospace,'JetBrains Mono','SF Mono','Cascadia Code',Consolas,monospace" font-size="14" fill="#8fa3ba"><tspan fill="#4ade80">&#9656;</tspan> CodeAlpha certified   <tspan fill="#4ade80">&#9656;</tspan> Intern @ CyArt Tech   <tspan fill="#4ade80">&#9656;</tspan> <tspan fill="#ffffff" font-weight="700">OPEN TO SOC ANALYST ROLES</tspan></text>
+<rect x="626" y="517.5142857142857" width="9" height="17" fill="#4ade80"><animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="0" y="-120" width="1100" height="120" fill="url(#scan)"><animate attributeName="y" values="-120;567" dur="6s" repeatCount="indefinite"/></rect>
 <rect x="0.5" y="0.5" width="1099" height="566" rx="14" fill="none" stroke="#1d2a3a"/>
 </g></svg>

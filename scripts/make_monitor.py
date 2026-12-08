@@ -43,11 +43,11 @@ NAME = f'font-family="{MONO}" font-size="46" font-weight="800" letter-spacing="4
 a(f'<text x="34" y="60" {NAME} fill="#ff2e63" opacity=".8">JAY LALKIYA<animateTransform attributeName="transform" type="translate" values="0 0;-4 1;3 -1;0 0;0 0;-2 0;0 0" keyTimes="0;.04;.08;.12;.7;.73;1" calcMode="discrete" dur="3s" repeatCount="indefinite"/></text>')
 a(f'<text x="34" y="60" {NAME} fill="#08d9d6" opacity=".8">JAY LALKIYA<animateTransform attributeName="transform" type="translate" values="0 0;4 -1;-3 1;0 0;0 0;2 1;0 0" keyTimes="0;.04;.08;.12;.7;.73;1" calcMode="discrete" dur="3s" repeatCount="indefinite"/></text>')
 a(f'<text x="34" y="60" {NAME} fill="#ffffff">JAY LALKIYA</text>')
-a(f'<text x="36" y="92" font-family="{MONO}" font-size="15" fill="#4ade80" letter-spacing="1.5">CYBER SECURITY INTERN <tspan fill="#5b738f">//</tspan> SOC · BLUE TEAM · RED TEAM <tspan fill="#5b738f">//</tspan> AHMEDABAD, INDIA</text>')
+a(f'<text x="36" y="92" font-family="{MONO}" font-size="15" fill="#4ade80" letter-spacing="1.5">CYBER SECURITY FRESHER <tspan fill="#5b738f">//</tspan> SOC · NETWORK SECURITY <tspan fill="#5b738f">//</tspan> AHMEDABAD, INDIA</text>')
 a(f'<circle cx="905" cy="40" r="7" fill="#ff4d4d"><animate attributeName="opacity" values="1;.15;1" dur="1s" repeatCount="indefinite"/></circle>')
 a(f'<text x="921" y="46" font-family="{MONO}" font-size="17" font-weight="700" fill="#ff6b6b" letter-spacing="3">LIVE</text>')
 a(f'<rect x="896" y="62" width="180" height="26" rx="4" fill="#2a0d10" stroke="#ff4d4d"><animate attributeName="stroke-opacity" values="1;.2;1" dur=".8s" repeatCount="indefinite"/></rect>')
-a(f'<text x="986" y="80" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="700" fill="#ff6b6b" letter-spacing="1.5">THREAT LEVEL: HIGH</text>')
+a(f'<text x="986" y="80" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="700" fill="#ff6b6b" letter-spacing="1.5">HONEYPOT DEMO</text>')
 a(f'<text x="896" y="104" font-family="{MONO}" font-size="10" fill="#5b738f" letter-spacing="1">SENSOR: GULLAKTRAP-01</text>')
 
 # panels
@@ -176,8 +176,8 @@ a(f'<rect x="{24+tw-70:.1f}" y="{SY+44:.1f}" width="20" height="6" rx="3" fill="
 
 # footer line
 FY = SY + 104
-a(f'<text x="34" y="{FY}" font-family="{MONO}" font-size="14" fill="#8fa3ba"><tspan fill="#4ade80">&#9656;</tspan> CodeAlpha certified   <tspan fill="#4ade80">&#9656;</tspan> Red team intern @ CyArt Tech   <tspan fill="#4ade80">&#9656;</tspan> <tspan fill="#ffffff" font-weight="700">OPEN TO SOC ANALYST ROLES</tspan></text>')
-a(f'<rect x="702" y="{FY-13}" width="9" height="17" fill="#4ade80"><animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>')
+a(f'<text x="34" y="{FY}" font-family="{MONO}" font-size="14" fill="#8fa3ba"><tspan fill="#4ade80">&#9656;</tspan> CodeAlpha certified   <tspan fill="#4ade80">&#9656;</tspan> Intern @ CyArt Tech   <tspan fill="#4ade80">&#9656;</tspan> <tspan fill="#ffffff" font-weight="700">OPEN TO SOC ANALYST ROLES</tspan></text>')
+a(f'<rect x="626" y="{FY-13}" width="9" height="17" fill="#4ade80"><animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>')
 
 # scanline sweeping down the whole screen
 a(f'<rect x="0" y="-120" width="{W}" height="120" fill="url(#scan)"><animate attributeName="y" values="-120;{H}" dur="6s" repeatCount="indefinite"/></rect>')
