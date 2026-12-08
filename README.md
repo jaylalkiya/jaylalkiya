@@ -18,6 +18,7 @@
   <a href="#internship-codealpha"><code>[ codealpha ]</code></a>&nbsp;
   <a href="#security-projects"><code>[ projects ]</code></a>&nbsp;
   <a href="#attck-coverage"><code>[ att&amp;ck ]</code></a>&nbsp;
+  <a href="#certifications"><code>[ certs ]</code></a>&nbsp;
   <a href="#experience"><code>[ experience ]</code></a>&nbsp;
   <a href="#contact"><code>[ contact ]</code></a>
 </p>
@@ -84,6 +85,14 @@ Green modules catch attacks. Red modules are attacks I built to learn where dete
 
 <p align="center">
   <picture><source media="(max-width: 1011px)" srcset="assets/attack-m.svg" /><img src="assets/attack.svg" alt="MITRE ATT&amp;CK coverage: T1110, T1105, T1557, T1557.002, T1557.003, T1557.004 and T1498" width="100%" /></picture>
+</p>
+
+<h2 id="certifications">&#9618; certifications</h2>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/82b4642d-b3ac-48e2-b5b3-78b9affdf9a5"><img src="https://img.shields.io/badge/APIsec-API%20Penetration%20Testing%20(12h)-4ade80?style=for-the-badge&labelColor=060b12" alt="API Penetration Testing, APIsec University, Dec 2026" /></a>
+  <a href="https://www.credly.com/badges/92d2e3b1-bb82-449a-8eec-8510f3a01be4"><img src="https://img.shields.io/badge/APIsec-API%20Security%20Fundamentals%20(2h)-4ade80?style=for-the-badge&labelColor=060b12" alt="API Security Fundamentals, APIsec University, Dec 2026" /></a>
+  <a href="https://lnkd.in/p/dvjfbfzX"><img src="https://img.shields.io/badge/CodeAlpha-Cyber%20Security%20Internship-4ade80?style=for-the-badge&labelColor=060b12" alt="CodeAlpha Cyber Security Internship certificate" /></a>
 </p>
 
 <h2 id="experience">&#9618; experience</h2>
