@@ -41,7 +41,7 @@ def operator():
     b = header(w, "PROFILE // whoami", "STATUS: OPEN TO WORK")
     rows = [("NAME", "Jay Lalkiya", WHITE), ("ROLE", "Cyber security fresher · SOC / network security", TEXT),
             ("BASE", "Ahmedabad, Gujarat, India", TEXT),
-            ("EDUCATION", "BCA (Honours) · CGPA 8.48 · 84.09%", TEXT),
+            ("EDUCATION", "BCA · CGPA 8.48 · Honours final year", TEXT),
             ("TRAINING", "NSQF Level 4 Cyber Security · 300+ hrs · Adani Saksham", TEXT),
             ("CURRENT", "Intern (red teaming domain) @ CyArt Tech", TEXT),
             ("COMPLETED", "Cyber security intern @ CodeAlpha · certified + LOR", GREEN),
@@ -65,7 +65,7 @@ def operator():
         b += (f'<circle cx="{cx+dx}" cy="{cy+dy}" r="4" fill="{c}" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4s" begin="{i*0.8}s" repeatCount="indefinite"/></circle>')
     b += f'<circle cx="{cx}" cy="{cy}" r="5" fill="{GREEN}"/>'
     b += T(cx, cy + r + 26, "OPEN TO WORK", 11, MUTED, 400, 'text-anchor="middle" letter-spacing="2"')
-    write("operator.svg", svg(w, h, "About me: Jay Lalkiya, cyber security fresher in Ahmedabad. BCA Honours, NSQF L4 cyber security trainee, intern at CyArt Tech, CodeAlpha internship completed, open to SOC analyst roles", b))
+    write("operator.svg", svg(w, h, "About me: Jay Lalkiya, cyber security fresher in Ahmedabad. BCA graduate now in the Honours year, NSQF L4 cyber security trainee, intern at CyArt Tech, CodeAlpha internship completed, open to SOC analyst roles", b))
 
 # ---------------------------------------------------------------- capability matrix
 def skills():

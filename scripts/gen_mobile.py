@@ -123,7 +123,7 @@ def monitor():
 # ------------------------------------------------------------------ operator file
 def operator():
     rows = [("NAME", "Jay Lalkiya", WHITE), ("ROLE", "Cyber security fresher", TEXT), ("BASE", "Ahmedabad, Gujarat", TEXT),
-            ("EDUCATION", "BCA (Hons) · CGPA 8.48", TEXT), ("TRAINING", "NSQF L4 · 300+ hrs · Adani", TEXT),
+            ("EDUCATION", "BCA 8.48 · Hons ongoing", TEXT), ("TRAINING", "NSQF L4 · 300+ hrs · Adani", TEXT),
             ("CURRENT", "Intern @ CyArt Tech", TEXT), ("COMPLETED", "CodeAlpha · cert + LOR", GREEN),
             ("FOCUS", "SOC · network · web sec", TEXT), ("SEEKING", "SOC analyst roles · now", AMBER)]
     b = head("PROFILE", "STATUS: OPEN TO WORK")

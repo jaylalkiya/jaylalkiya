@@ -26,7 +26,7 @@
 <h2 id="whoami">&#9618; whoami</h2>
 
 <p align="center">
-  <picture><source media="(max-width: 1011px)" srcset="assets/operator-m.svg" /><img src="assets/operator.svg" alt="About me: Jay Lalkiya, cyber security fresher in Ahmedabad. BCA Honours (CGPA 8.48), NSQF Level 4 cyber security trainee at Adani Saksham, intern at CyArt Tech, CodeAlpha internship completed, open to SOC analyst roles" width="100%" /></picture>
+  <picture><source media="(max-width: 1011px)" srcset="assets/operator-m.svg" /><img src="assets/operator.svg" alt="About me: Jay Lalkiya, cyber security fresher in Ahmedabad. BCA graduate (CGPA 8.48) now in the Honours year, NSQF Level 4 cyber security trainee at Adani Saksham, intern at CyArt Tech, CodeAlpha internship completed, open to SOC analyst roles" width="100%" /></picture>
 </p>
 
 I'm a cyber security fresher from Ahmedabad. I studied BCA and worked as a web developer intern (React, Node.js, Java), so I know how web apps are built. Now I'm learning security: 300+ hours of NSQF Level 4 training, a finished internship at CodeAlpha, and an ongoing internship at CyArt Tech. I'm looking for SOC analyst and entry-level security roles.
@@ -91,6 +91,7 @@ Green projects detect attacks. Red projects are attack tools I built to learn ho
 
 - [API Penetration Testing (12 hours)](https://www.credly.com/badges/82b4642d-b3ac-48e2-b5b3-78b9affdf9a5) &ndash; APIsec University, Dec 2026
 - [API Security Fundamentals (2 hours)](https://www.credly.com/badges/92d2e3b1-bb82-449a-8eec-8510f3a01be4) &ndash; APIsec University, Dec 2026
+- [TryHackMe: 8 rooms completed](https://tryhackme.com/p/jaylalkiya02) &ndash; Wazuh, Exploring Wazuh, Intro to Endpoint Security, Metasploit, AD: Basic Enumeration
 - [Cyber Security Internship certificate + letter of recommendation](https://lnkd.in/p/dvjfbfzX) &ndash; CodeAlpha, Nov 2026
 
 <h2 id="experience">&#9618; experience</h2>
@@ -107,7 +108,7 @@ Green projects detect attacks. Red projects are attack tools I built to learn ho
 
 <p align="center">
   <a href="mailto:jaylalkiya02@gmail.com"><img src="https://img.shields.io/badge/Email-060b12?style=for-the-badge&logo=gmail&logoColor=4ade80" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/jay-lalkiya-527149302/"><img src="https://img.shields.io/badge/LinkedIn-060b12?style=for-the-badge&logo=linkedin&logoColor=4ade80" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/jay-lalkiya/"><img src="https://img.shields.io/badge/LinkedIn-060b12?style=for-the-badge&logo=linkedin&logoColor=4ade80" alt="LinkedIn" /></a>
   <a href="https://jaylalkiyaportfolio.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-060b12?style=for-the-badge&logo=cloudflarepages&logoColor=4ade80" alt="Portfolio" /></a>
 </p>
 
